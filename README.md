@@ -28,3 +28,14 @@ telecom-customer-intelligence/
 ├── Dockerfile                  # Container image definition for Streamlit on port 8501
 ├── requirements.txt            # Python dependencies
 └── README.md
+```
+
+
+#Local Setup & Running
+
+Run with Python / Streamlit
+
+git clone [https://github.com/belybutcher/telecom-customer-intelligence.git](https://github.com/belybutcher/telecom-customer-intelligence.git)
+cd telecom-customer-intelligence
+pip install --no-cache-dir -r requirements.txt
+streamlit run app/streamlit_app.py
