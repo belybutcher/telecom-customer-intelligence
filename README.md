@@ -31,11 +31,23 @@ telecom-customer-intelligence/
 ```
 
 
-#Local Setup & Running
+## Local Setup & Running
 
-Run with Python / Streamlit
+## 1. Run with Python / Streamlit
 
-git clone [https://github.com/belybutcher/telecom-customer-intelligence.git](https://github.com/belybutcher/telecom-customer-intelligence.git)
-cd telecom-customer-intelligence
-pip install --no-cache-dir -r requirements.txt
-streamlit run app/streamlit_app.py
+``` Bash
+$ git clone [https://github.com/belybutcher/telecom-customer-intelligence.git](https://github.com/belybutcher/telecom-customer-intelligence.git)
+$ cd telecom-customer-intelligence
+$ pip install --no-cache-dir -r requirements.txt
+$ streamlit run app/streamlit_app.py
+```
+
+## 2. Build & Run with Docker
+``` Shell
+$docker build -t nile-connect-app .$ docker run -d --name nile-connect-app -p 8501:8501 nile-connect-app:latest
+  ```
+
+## 3. Pull & Run Pre-Built Image from Docker Hub
+``` Shell
+$docker pull belal9yaseen/nile-connect-app:latest$ docker run -d --name nile-connect-app --restart unless-stopped -p 8501:8501 belal9yaseen/nile-connect-app:latest
+```
