@@ -1,0 +1,30 @@
+# Nile Connect — Telecom Customer Intelligence
+
+An end-to-end customer intelligence application and interactive Streamlit dashboard for **Nile Connect**, combining predictive churn and billing models, customer segmentation, and bundle recommendations with local and containerized deployment support.
+
+## Key Features & Dashboard Structure
+
+The interactive dashboard (`app/streamlit_app.py`) is organized into four tabs:
+
+* **Executive Overview:** High-level KPIs, customer base metrics, and executive summary insights.
+* **Churn & Bill Simulator:** Interactive what-if simulator for predicting monthly bills and customer churn risk.
+* **Behavioral Segments:** Exploration of customer behavioral segments and usage patterns.
+* **Bundle Recommender:** Bundle and cross-sell recommendations powered by mined association rules.
+
+## Project Structure
+
+```text
+telecom-customer-intelligence/
+├── app/
+│   └── streamlit_app.py        # Multi-tab Streamlit GUI application
+├── data/
+│   ├── customers.csv           # Customer dataset
+│   └── usage_behavior.csv      # Customer usage behavior dataset
+├── models/
+│   ├── bill_regressor.joblib   # Serialized monthly bill regression model
+│   ├── churn_classifier.joblib # Serialized churn classification model
+│   ├── segment_bundle.joblib   # Serialized segmentation bundle
+│   └── association_rules.parquet # Serialized association rules (stringified itemsets)
+├── Dockerfile                  # Container image definition for Streamlit on port 8501
+├── requirements.txt            # Python dependencies
+└── README.md
